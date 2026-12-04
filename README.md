@@ -1,6 +1,6 @@
 # All About Riya Pal
 
-An interactive, seven-slide career presentation designed as a responsive static website. It introduces Riya, her finance and creative business interests, relevant experience, strengths, growth areas, and contact details. The résumé remains available to download from the site.
+An interactive, seven-slide career presentation designed as a responsive static website. It introduces Riya, her finance and research background, the marketing and strategy roles she is exploring, relevant projects, strengths, growth areas, and contact details. The résumé remains available to download from the site.
 
 ## Preview
 
@@ -12,6 +12,6 @@ This is a static website with no backend, form, or response storage. Upload thes
 
 ## Content
 
-Résumé details, dates, education, projects, skills, and certifications are based on the supplied résumé. The tutorial magazine and grocery-app study are presented as projects, not professional campaign work. No professional social media campaigns, marketing results, or branding engagements are claimed.
+Résumé details, dates, education, projects, skills, and certifications are based on the supplied résumé. Target roles include digital marketing, market research or consumer insights, marketing strategy, and research-led business strategy. The tutorial magazine and grocery-app study are presented as projects, not professional campaign work. No professional social media campaigns, marketing results, or branding engagements are claimed.
 
 To update the presentation, edit index.html. The résumé download is Riya_Pal_Resume.docx.
