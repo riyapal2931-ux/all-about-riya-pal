@@ -67,7 +67,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
 .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 19px; color: var(--coral); font-size: 9px; font-weight: 900; letter-spacing: .2em; }
 .light-eyebrow { color: #e9ded8; }
 .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--coral); box-shadow: 0 0 14px rgba(244,67,82,.7); }
-.cover-copy h1 { margin: 0 0 22px; font: 400 clamp(52px, 6.6vw, 84px)/.96 var(--serif); letter-spacing: -.065em; }
+.cover-copy h1 { margin: 0 0 22px; font: 400 clamp(52px, 6.2vw, 80px)/.96 var(--serif); letter-spacing: -.065em; }
 .cover-copy h1 em { color: var(--coral); }
 .cover-lede { max-width: 650px; margin: 0 0 13px; color: rgba(247,245,241,.92); font-size: clamp(15px, 1.45vw, 18px); line-height: 1.68; }
 .cover-small { max-width: 590px; margin: 0 0 24px; color: var(--muted); font-size: 13px; line-height: 1.65; }
