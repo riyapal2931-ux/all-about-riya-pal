@@ -117,7 +117,7 @@ if (portraitSvg && eyePupils.length && !reduceMotion) {
       const dx = point.x - Number(pupil.dataset.eyeX);
       const dy = point.y - Number(pupil.dataset.eyeY);
       const distance = Math.hypot(dx, dy) || 1;
-      const travel = Math.min(5, distance * 0.09);
+      const travel = Math.min(8, distance * 0.13);
       const x = (dx / distance * travel).toFixed(2);
       const y = (dy / distance * travel).toFixed(2);
       pupil.setAttribute('transform', `translate(${x} ${y})`);
