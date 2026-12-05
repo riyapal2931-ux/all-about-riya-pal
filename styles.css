@@ -103,12 +103,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
 .portrait-frame { position: relative; z-index: 2; display: block; width: min(100%, 380px); aspect-ratio: 1024 / 1121; align-self: end; margin: 0 auto; overflow: hidden; border: 1px solid rgba(255,255,255,.38); border-radius: 18px 18px 72px 18px; box-shadow: 0 24px 55px rgba(18,12,28,.32); transition: transform .35s cubic-bezier(.2,.75,.25,1); }
 .character-stage:hover .portrait-frame { transform: translateY(-4px); }
 .riya-illustration { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.character-proof { position: absolute; z-index: 5; right: 8%; bottom: 0; left: 8%; display: grid; grid-template-columns: repeat(3, 1fr); overflow: hidden; border: 1px solid rgba(255,255,255,.34); border-radius: 11px; background: rgba(18,15,25,.84); box-shadow: 0 16px 35px rgba(25,10,28,.25); backdrop-filter: blur(14px); }
-.character-proof a { display: grid; justify-items: center; gap: 3px; padding: 10px 5px 9px; text-decoration: none; transition: background .2s ease; }
-.character-proof a + a { border-left: 1px solid rgba(255,255,255,.16); }
-.character-proof a:hover { background: rgba(255,255,255,.1); }
-.character-proof strong { color: #fff8f2; font: 400 23px/.95 var(--serif); letter-spacing: -.04em; }
-.character-proof span { color: #d7cbd4; font-size: 6px; font-weight: 900; letter-spacing: .14em; }
 .character-stage .art-side-note { z-index: 3; right: 1%; bottom: 27%; color: rgba(255,255,255,.75); }
 
 .slide-kicker { display: flex; align-items: center; gap: 12px; margin: 0 0 19px; }
@@ -277,9 +271,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
   .cover-art.character-stage { min-height: 250px; }
   .portrait-frame { width: min(100%, 275px); }
   .character-backdrop { inset: auto auto 8px 50%; width: min(100%, 275px); }
-  .character-proof { right: 5%; left: 5%; }
-  .character-proof a { padding: 8px 4px 7px; }
-  .character-proof strong { font-size: 19px; }
   .character-stage .art-side-note { right: 1%; bottom: 30%; font-size: 5px; }
   .cover-sun { width: 180px; }
   .cover-ring { width: 220px; }
