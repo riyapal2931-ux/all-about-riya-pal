@@ -97,7 +97,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
 .cover-bottom { grid-column: 1 / -1; grid-row: 2; display: flex; justify-content: space-between; margin-top: 17px; padding-top: 13px; border-top: 1px solid var(--line); color: var(--subtle); font-size: 8px; font-weight: 800; letter-spacing: .16em; }
 
 .character-stage { min-height: 420px; isolation: isolate; align-items: end; }
-.character-backdrop { position: absolute; z-index: 0; inset: 18px 5% 10px; overflow: hidden; border: 1px solid rgba(255,255,255,.25); border-radius: 24px 24px 110px 24px; background: linear-gradient(145deg, #ff8b6c 0%, #f44f69 42%, #a83278 76%, #522458 100%); box-shadow: 0 26px 70px rgba(208,48,93,.28), inset 0 1px 0 rgba(255,255,255,.22); }
+.character-backdrop { position: absolute; z-index: 0; inset: auto auto 8px 50%; width: min(100%, 380px); aspect-ratio: 1024 / 1121; overflow: hidden; transform: translateX(calc(-50% + 12px)) translateY(-9px); border: 1px solid rgba(255,255,255,.25); border-radius: 18px 18px 72px 18px; background: linear-gradient(145deg, #ff8b6c 0%, #f44f69 42%, #a83278 76%, #522458 100%); box-shadow: 0 26px 70px rgba(208,48,93,.28), inset 0 1px 0 rgba(255,255,255,.22); }
 .character-backdrop::before { position: absolute; top: 4%; right: -17%; width: 88%; aspect-ratio: 1; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; box-shadow: 0 0 0 18px rgba(255,255,255,.045), 0 0 0 42px rgba(255,255,255,.035); content: ""; }
 .character-backdrop::after { position: absolute; bottom: -10%; left: -15%; width: 65%; aspect-ratio: 1; border-radius: 50%; background: rgba(76,26,81,.24); filter: blur(18px); content: ""; }
 .portrait-frame { position: relative; z-index: 2; display: block; width: min(100%, 380px); aspect-ratio: 1024 / 1121; align-self: end; margin: 0 auto; overflow: hidden; border: 1px solid rgba(255,255,255,.38); border-radius: 18px 18px 72px 18px; box-shadow: 0 24px 55px rgba(18,12,28,.32); transition: transform .35s cubic-bezier(.2,.75,.25,1); }
@@ -279,8 +279,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
   .button { min-height: 41px; padding-inline: 15px; font-size: 10px; }
   .cover-art { min-height: 215px; grid-column: 1; grid-row: 2; }
   .cover-art.character-stage { min-height: 250px; }
-  .portrait-frame { width: min(100%, 226px); }
-  .character-backdrop { inset: 8px 3% 8px; border-radius: 17px 17px 74px 17px; }
+  .portrait-frame { width: min(100%, 275px); }
+  .character-backdrop { inset: auto auto 8px 50%; width: min(100%, 275px); }
   .cursor-hint { top: 19px; left: 7%; padding: 6px 8px; font-size: 6px; }
   .character-proof { right: 5%; left: 5%; }
   .character-proof a { padding: 8px 4px 7px; }
