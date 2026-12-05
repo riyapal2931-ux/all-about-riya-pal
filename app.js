@@ -117,9 +117,9 @@ if (portraitSvg && eyePupils.length && !reduceMotion) {
       const dx = point.x - Number(pupil.dataset.eyeX);
       const dy = point.y - Number(pupil.dataset.eyeY);
       const distance = Math.hypot(dx, dy) || 1;
-      const travel = Math.min(6, distance * 0.13);
+      const travel = Math.min(7.5, distance * 0.16);
       const x = (dx / distance * travel).toFixed(2);
-      const y = (dy / distance * travel).toFixed(2);
+      const y = (dy / distance * travel * 0.6).toFixed(2);
       pupil.setAttribute('transform', `translate(${x} ${y})`);
     });
   }
