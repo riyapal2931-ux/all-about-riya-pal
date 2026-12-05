@@ -234,8 +234,8 @@ h1, h2, h3, h4, p { margin-top: 0; }
 
 @media (max-width: 900px) {
   .cover-content { grid-template-columns: 1fr .82fr; padding-inline: 6vw; }
-  .cover-copy h1 { font-size: clamp(36px, 5.2vw, 48px); }
-  .cover-paper { right: 74px; }
+  .cover-copy h1 { font-size: clamp(32px, 4.8vw, 43px); }
+  .cover-paper { right: 24px; width: 205px; }
   .cover-sun { right: 15px; }
   .ring-a { right: 35px; }
   .ring-b { right: 0; }
@@ -483,6 +483,7 @@ h1, h2, h3, h4, p { margin-top: 0; }
   .education-card > div { grid-column: 1; grid-row: 2; }
   .education-card > .education-pointer { grid-column: 2; grid-row: 2; }
 }
+
 
 
 
