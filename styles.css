@@ -54,8 +54,6 @@ h1, h2, h3, h4, p { margin-top: 0; }
 .cover-copy { position: relative; z-index: 2; align-self: center; max-width: 650px; padding: 28px 0 12px; }
 .light-eyebrow { margin-bottom: 23px; color: var(--lime); }
 .light-eyebrow .live-dot { background: var(--orange); }
-.cover-name { display: flex; align-items: center; gap: 13px; margin-bottom: 15px; color: rgba(255,255,255,.58); font-size: 9px; font-weight: 800; letter-spacing: .2em; }
-.cover-name span { padding: 5px 8px; border: 1px solid rgba(255,255,255,.25); border-radius: 20px; font-size: 7px; letter-spacing: .1em; }
 .cover-copy h1 { margin: 0 0 21px; font: 400 clamp(46px, 5.2vw, 68px)/.94 var(--serif); letter-spacing: -.055em; }
 .cover-copy h1 em { color: var(--lime); }
 .cover-lede { max-width: 510px; margin: 0 0 10px; color: rgba(255,255,255,.92); font-size: clamp(14px, 1.5vw, 17px); line-height: 1.65; }
@@ -272,7 +270,6 @@ h1, h2, h3, h4, p { margin-top: 0; }
   .cover-content { width: 100%; grid-template-columns: 1fr; align-content: start; padding: 0 22px 22px; }
   .cover-copy { padding: 31px 0 0; }
   .light-eyebrow { margin-bottom: 17px; font-size: 8px; }
-  .cover-name { margin-bottom: 11px; font-size: 8px; }
   .cover-copy h1 { font-size: clamp(38px, 10vw, 48px); }
   .cover-lede { max-width: 530px; font-size: 13px; }
   .cover-small { margin-bottom: 16px; font-size: 10px; }
