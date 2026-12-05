@@ -23,7 +23,7 @@ function renderControls() {
   });
 }
 
-function goToSlide(nextIndex, direction = 1, updateHash = true) {
+function goToSlide(nextIndex, direction = 1) {
   if (nextIndex < 0 || nextIndex >= slides.length || nextIndex === activeIndex) return;
   const oldSlide = slides[activeIndex];
   const nextSlide = slides[nextIndex];
@@ -37,7 +37,6 @@ function goToSlide(nextIndex, direction = 1, updateHash = true) {
   nextSlide.inert = false;
   activeIndex = nextIndex;
   renderControls();
-  if (updateHash) history.replaceState(null, '', `#slide-${activeIndex + 1}`);
 }
 
 slides.forEach((slide, index) => {
@@ -84,7 +83,7 @@ document.querySelector('#deck').addEventListener('touchend', (event) => {
   goToSlide(activeIndex + (deltaX < 0 ? 1 : -1), deltaX < 0 ? 1 : -1);
 }, { passive: true });
 
-const initialSlide = Number(location.hash.match(/^#slide-(\d+)$/)?.[1]);
+const initialSlide = 0;
 slides.forEach((slide, index) => {
   const active = index === (Number.isInteger(initialSlide) && initialSlide > 0 && initialSlide <= slides.length ? initialSlide - 1 : 0);
   slide.classList.toggle('is-active', active);
