@@ -95,37 +95,4 @@ slides.forEach((slide, index) => {
 activeIndex = slides.findIndex((slide) => slide.classList.contains('is-active'));
 renderControls();
 
-const portraitSvg = document.querySelector('#riya-character');
-const eyePupils = Array.from(document.querySelectorAll('.eye-pupil'));
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-if (portraitSvg && eyePupils.length && !reduceMotion) {
-  function resetEyes() {
-    eyePupils.forEach((pupil) => pupil.setAttribute('transform', 'translate(0 0)'));
-  }
-
-  function followPointer(event) {
-    if (event.pointerType === 'touch') return;
-    const matrix = portraitSvg.getScreenCTM();
-    if (!matrix) return;
-    const pointer = portraitSvg.createSVGPoint();
-    pointer.x = event.clientX;
-    pointer.y = event.clientY;
-    const point = pointer.matrixTransform(matrix.inverse());
-
-    eyePupils.forEach((pupil) => {
-      const dx = point.x - Number(pupil.dataset.eyeX);
-      const dy = point.y - Number(pupil.dataset.eyeY);
-      const distance = Math.hypot(dx, dy) || 1;
-      const travel = Math.min(7.5, distance * 0.16);
-      const x = (dx / distance * travel).toFixed(2);
-      const y = (dy / distance * travel * 0.6).toFixed(2);
-      pupil.setAttribute('transform', `translate(${x} ${y})`);
-    });
-  }
-
-  window.addEventListener('pointermove', followPointer, { passive: true });
-  window.addEventListener('blur', resetEyes);
-  document.documentElement.addEventListener('pointerleave', resetEyes);
-}
 
