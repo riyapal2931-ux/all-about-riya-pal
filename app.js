@@ -69,7 +69,7 @@ let scrollFrame = 0;
 function updateActiveFromScroll() {
   scrollFrame = 0;
   const headerBottom = document.querySelector('.deck-header')?.getBoundingClientRect().bottom || 0;
-  const activeLine = headerBottom + 32;
+  const activeLine = Math.max(headerBottom + 32, window.innerHeight * 0.42);
   let currentIndex = 0;
   sections.forEach((section, index) => {
     if (section.getBoundingClientRect().top <= activeLine) currentIndex = index;
