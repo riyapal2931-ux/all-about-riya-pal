@@ -34,6 +34,7 @@ function renderControls() {
 
 function goToSection(index) {
   if (index < 0 || index >= sections.length) return;
+  markCurrentSection(index);
   sections[index].scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
@@ -64,13 +65,22 @@ function markCurrentSection(index) {
   renderControls();
 }
 
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver((entries) => {
-    const visible = entries
-      .filter((entry) => entry.isIntersecting)
-      .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-    if (visible) markCurrentSection(sections.indexOf(visible.target));
-  }, { rootMargin: '-22% 0px -58% 0px', threshold: [0, 0.15, 0.4, 0.7] });
-  sections.forEach((section) => observer.observe(section));
+let scrollFrame = 0;
+function updateActiveFromScroll() {
+  scrollFrame = 0;
+  const headerBottom = document.querySelector('.deck-header')?.getBoundingClientRect().bottom || 0;
+  const activeLine = headerBottom + 32;
+  let currentIndex = 0;
+  sections.forEach((section, index) => {
+    if (section.getBoundingClientRect().top <= activeLine) currentIndex = index;
+  });
+  markCurrentSection(currentIndex);
 }
+
+window.addEventListener('scroll', () => {
+  if (scrollFrame) return;
+  scrollFrame = window.requestAnimationFrame(updateActiveFromScroll);
+}, { passive: true });
+window.addEventListener('resize', updateActiveFromScroll);
+updateActiveFromScroll();
 renderControls();
