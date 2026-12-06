@@ -341,3 +341,60 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 
+/* Scroll-first portfolio flow */
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body.deck-body { display: block; height: auto; min-height: 100vh; min-height: 100dvh; overflow-x: hidden; overflow-y: auto; }
+.deck-header { position: sticky; top: 0; z-index: 50; height: auto; min-height: 74px; flex-wrap: wrap; background: rgba(9,9,13,.96); backdrop-filter: blur(18px); }
+.deck-stage { position: relative; min-height: 0; overflow: visible; }
+.deck-slide { position: relative; inset: auto; display: flex; min-height: 82vh; overflow: visible; padding: clamp(48px,6vw,80px) clamp(24px,6.2vw,96px); opacity: 1; visibility: visible; transform: none; transition: none; scroll-margin-top: 96px; }
+.deck-slide.is-active { z-index: auto; opacity: 1; visibility: visible; transform: none; }
+.slide-cover { min-height: calc(100vh - 74px); }
+.slide-content { min-height: auto; justify-content: center; }
+.deck-controls { display: none !important; }
+.primary-nav a.is-current { color: var(--ink); }
+.header-cta { min-height: 36px; gap: 7px; padding: 0 13px; font-size: 9px; white-space: nowrap; }
+.cover-role { margin: -8px 0 18px; color: var(--gold); font-size: 10px; font-weight: 900; letter-spacing: .15em; }
+.hero-proof { display: grid; max-width: 610px; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 15px; margin: 20px 0 24px; }
+.hero-proof > div { display: flex; min-width: 0; flex-direction: column; gap: 5px; padding-top: 9px; border-top: 1px solid var(--line); }
+.hero-proof strong { color: var(--ink); font: 400 clamp(20px,2.5vw,30px)/1 var(--serif); }
+.hero-proof span { color: var(--muted); font-size: 9px; line-height: 1.35; }
+.growth-bottom { align-items: flex-start; flex-direction: column; gap: 7px; text-transform: none; letter-spacing: 0; line-height: 1.4; }
+.growth-bottom span { color: var(--gold); font-size: 8px; letter-spacing: .13em; }
+@media (max-width: 760px) {
+  html { scroll-padding-top: 108px; }
+  .deck-header { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 0 10px; padding: 10px 16px 0; }
+  .header-actions { grid-column: 2; grid-row: 1; gap: 8px; margin: 0; }
+  .availability { display: none; }
+  .header-link { padding: 8px 9px; font-size: 8px; }
+  .header-cta { min-height: 32px; padding: 0 9px; font-size: 8px; }
+  .primary-nav { display: flex; grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; gap: 18px; min-width: 0; overflow-x: auto; padding: 9px 0 11px; scrollbar-width: none; white-space: nowrap; }
+  .primary-nav::-webkit-scrollbar { display: none; }
+  .primary-nav a { flex: 0 0 auto; font-size: 9px; }
+  .deck-slide { min-height: auto; padding: 42px 20px; scroll-margin-top: 106px; }
+  .slide-cover { min-height: auto; }
+  .slide-content { justify-content: flex-start; }
+  .cover-content { grid-template-columns: minmax(0,1fr); grid-template-rows: auto auto auto; align-content: start; gap: 18px; }
+  .cover-copy { grid-column: 1; grid-row: 1; }
+  .cover-art { grid-column: 1; grid-row: 2; }
+  .cover-bottom { grid-row: 3; }
+  .hero-proof { gap: 9px; margin: 17px 0 20px; }
+  .hero-proof span { font-size: 8px; }
+  .slide-heading { grid-template-columns: 1fr; gap: 14px; }
+  .work-timeline, .role-path-grid, .fit-proof-grid, .growth-grid, .credential-layout, .contact-layout { grid-template-columns: 1fr; }
+  .work-entry { min-height: 235px; }
+  .fit-proof { min-height: auto; }
+  .hiring-callout { grid-template-columns: 1fr; gap: 8px; }
+  .education-card { grid-template-columns: 1fr auto; }
+  .education-card > div { grid-column: 1; }
+  .education-pointer { display: none; }
+  .education-card > strong { grid-column: 2; grid-row: 1 / span 2; }
+}
+@media (max-width: 480px) {
+  .deck-header { grid-template-columns: 1fr; gap: 6px; }
+  .brand { grid-column: 1; grid-row: 1; }
+  .header-actions { grid-column: 1; grid-row: 2; justify-content: flex-start; }
+  .primary-nav { grid-column: 1; grid-row: 3; }
+  .cover-role { font-size: 9px; }
+  .hero-proof strong { font-size: 19px; }
+  .hero-proof span { font-size: 7px; }
+}
