@@ -398,3 +398,11 @@ body.deck-body { display: block; height: auto; min-height: 100vh; min-height: 10
   .hero-proof strong { font-size: 19px; }
   .hero-proof span { font-size: 7px; }
 }
+/* Fixed section controls for the scroll-first page */
+body.deck-body { padding-bottom: 84px; }
+.deck-controls { position: fixed; inset: auto 0 0; z-index: 100; display: grid !important; height: 72px; border-top: 1px solid var(--line); background: rgba(10,10,14,.94); backdrop-filter: blur(18px); }
+@media (max-width: 760px) {
+  body.deck-body { padding-bottom: 72px; }
+  .deck-controls { height: 66px; grid-template-columns: 38px minmax(0,1fr) 38px; gap: 10px; padding-inline: 12px; }
+  .arrow-button { width: 35px; height: 35px; }
+}
