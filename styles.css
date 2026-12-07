@@ -406,3 +406,9 @@ body.deck-body { padding-bottom: 84px; }
   .deck-controls { height: 66px; grid-template-columns: 38px minmax(0,1fr) 38px; gap: 10px; padding-inline: 12px; }
   .arrow-button { width: 35px; height: 35px; }
 }
+
+/* Extra room keeps the role slide clear of the sticky header. */
+.slide-paths { padding-top: clamp(88px, 8vw, 104px); }
+@media (max-width: 760px) {
+  .slide-paths { padding-top: 88px; }
+}
