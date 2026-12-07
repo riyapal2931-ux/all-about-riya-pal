@@ -408,7 +408,7 @@ body.deck-body { padding-bottom: 84px; }
 }
 
 /* Extra room keeps the role slide clear of the sticky header. */
-.slide-paths { padding-top: clamp(88px, 8vw, 104px); }
+.slide-paths { padding-top: clamp(104px, 8vw, 120px); }
 @media (max-width: 760px) {
-  .slide-paths { padding-top: 88px; }
+  .slide-paths { padding-top: 104px; }
 }
